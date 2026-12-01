@@ -1067,22 +1067,3 @@ elif nav_page == "5. 📋 Conclusion & Key Takeaways":
             • <b>Scenario 3 (Buyer Arbitrage)</b>: Buyers can capture positive spread in the Arbitrage Buy Zone (&Delta; > +$300) and should demand discounts in the Caution Zone (&Delta; < -$300).
         </div>
         """, unsafe_allow_html=True)
-        
-    st.markdown("---")
-    st.subheader("📥 Comprehensive Technical Report & Econometric Guide")
-    st.write("Download the complete 18-page publication documentation containing full mathematical proofs, econometric diagnostics, speaking scripts, and references:")
-    
-    pdf_path = os.path.join(BASE_DIR, "Streamlit_Linear_Rehearsal_Guide.pdf")
-    if os.path.exists(pdf_path):
-        with open(pdf_path, "rb") as f:
-            pdf_bytes = f.read()
-        st.download_button(
-            label="📄 Download Comprehensive Technical Report & Econometric Guide (PDF)",
-            data=pdf_bytes,
-            file_name="Wholesale_Vehicle_Valuation_Econometric_Report.pdf",
-            mime="application/pdf"
-        )
-    else:
-        st.info("The Econometric Report PDF is available in the repository root.")
-
-
