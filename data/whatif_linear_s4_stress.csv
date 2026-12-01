@@ -1,0 +1,5 @@
+Stress_State,Condition_Shock,Mileage_Shock,Age_Shock_Years,Condition_Valuation_Impact,Mileage_Valuation_Impact,Age_Valuation_Impact,Total_Collateral_Loss,Recommended_LTV_Haircut_Pct
+Base Market State,0,0,0,0,0,0,0,0
+Mild Wear / Commute Drift,-5,10000,0,-181.327193152045,-15.0279896258791,0,-196.355182777924,1.63629318981603
+Severe Fleet Wear,-12,25000,1,-435.185263564908,-37.5699740646977,-75.3703663759313,-548.125604005537,4.56771336671281
+Adverse Economic Distress,-20,45000,2,-725.30877260818,-67.6259533164559,-150.740732751863,-943.675458676498,7.86396215563749

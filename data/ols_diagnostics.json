@@ -1,0 +1,11 @@
+{
+  "bp_statistic": 5.7661,
+  "bp_pvalue": 0.972,
+  "dw_statistic": 2.0066,
+  "dw_pvalue": 0.6293,
+  "skewness": 3.2212,
+  "kurtosis": 525.5882,
+  "r2_adj": 0.0723,
+  "f_statistic": 3033.4095,
+  "sigma": 1657.401
+}

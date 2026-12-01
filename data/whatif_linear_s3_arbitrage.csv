@@ -1,0 +1,13 @@
+Make_Tier,Condition,Cond_Tier,Predicted_Delta,Action_Advice
+Domestic Volume,15,Poor (15),-543.981579456135,Heavy Arbitrage Buy Zone
+Import Volume,15,Poor (15),-543.332090939819,Heavy Arbitrage Buy Zone
+Luxury Tier,15,Poor (15),-692.025145258942,Heavy Arbitrage Buy Zone
+Domestic Volume,25,Fair (25),-181.327193152045,Discount Buy / Target Arbitrage
+Import Volume,25,Fair (25),-180.677704635729,Discount Buy / Target Arbitrage
+Luxury Tier,25,Fair (25),-329.370758954852,Heavy Arbitrage Buy Zone
+Domestic Volume,35,Good (35),181.327193152045,Fair Value / Normal Clear
+Import Volume,35,Good (35),181.976681668361,Fair Value / Normal Clear
+Luxury Tier,35,Good (35),33.2836273492379,Fair Value / Normal Clear
+Domestic Volume,45,Excellent (45),543.981579456135,Strong Sell / Premium Clear
+Import Volume,45,Excellent (45),544.631067972451,Strong Sell / Premium Clear
+Luxury Tier,45,Excellent (45),395.938013653328,Strong Sell / Premium Clear
