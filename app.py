@@ -1,4 +1,4 @@
-"""
+﻿"""
 ================================================================================
 Wholesale Automotive Valuation & Econometric Inefficiency Hub
 Standalone Linear Regression & Strategic What-If Presentation System
@@ -320,7 +320,6 @@ with st.sidebar:
     )
     
     st.markdown("---")
-    st.markdown("**Standalone Research Scope:**")
     st.info(
         "• Baseline MMR Error & EDA\n"
         "• Multiple Linear Regression\n"
@@ -1094,13 +1093,3 @@ elif nav_page == "5. 📋 Conclusion & Key Takeaways":
         st.info("The Econometric Report PDF is available in the repository root.")
 
 
-# ==============================================================================
-# PRESENTATION FOOTER (All Pages)
-# ==============================================================================
-st.markdown("""
-<div class="presentation-footer">
-    Wholesale Vehicle Valuation & Econometric Inefficiency Hub &nbsp;|&nbsp; 
-    Data Source: 544,448 Clean Wholesale Auction Transactions &nbsp;|&nbsp; 
-    Multiple Linear Regression (OLS) Error Correction Framework
-</div>
-""", unsafe_allow_html=True)
