@@ -319,13 +319,6 @@ with st.sidebar:
         index=0
     )
     
-    st.markdown("---")
-    st.info(
-        "• Baseline MMR Error & EDA\n"
-        "• Multiple Linear Regression\n"
-        "• What-If Analysis\n\n"
-        "**Dataset**: 544,448 Clean Auction Transactions"
-    )
 
 # ==============================================================================
 # MODULE 1: EXECUTIVE BRIEF & PROBLEM STATEMENT
