@@ -313,7 +313,7 @@ with st.sidebar:
             "1. 🏠 Executive Brief & Problem Statement",
             "2. 📊 Baseline Error Auditing & EDA",
             "3. 📐 Multiple Linear Regression (OLS)",
-            "4. 🔮 Linear What-If Counterfactual Simulator",
+            "4. 🔮 What-If Analysis",
             "5. 📋 Conclusion & Key Takeaways"
         ],
         index=0
@@ -324,7 +324,7 @@ with st.sidebar:
     st.info(
         "• Baseline MMR Error & EDA\n"
         "• Multiple Linear Regression\n"
-        "• Linear What-If Simulation\n\n"
+        "• What-If Analysis\n\n"
         "**Dataset**: 544,448 Clean Auction Transactions"
     )
 
@@ -777,10 +777,10 @@ elif nav_page == "3. 📐 Multiple Linear Regression (OLS)":
             """, unsafe_allow_html=True)
 
 # ==============================================================================
-# MODULE 4: LINEAR WHAT-IF COUNTERFACTUAL SIMULATOR
+# MODULE 4: WHAT-IF ANALYSIS
 # ==============================================================================
-elif nav_page == "4. 🔮 Linear What-If Counterfactual Simulator":
-    st.header("Linear What-If Counterfactual Simulator")
+elif nav_page == "4. 🔮 What-If Analysis":
+    st.header("What-If Analysis")
     
     # Clean High-Contrast Parameter Header (Clean HTML badges, No broken LaTeX)
     st.markdown("""
