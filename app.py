@@ -353,9 +353,9 @@ if nav_page == "1. 🏠 Executive Brief & Problem Statement":
     with col2:
         st.markdown(f"""
         <div class="metric-card">
-            <div class="metric-label">2. OLS Bias Eliminated</div>
+            <div class="metric-label">2. Post-OLS Bias</div>
             <div class="metric-value val-ols">$0.00</div>
-            <div class="metric-sub val-ols">100% Macro Bias Neutralized</div>
+            <div class="metric-sub val-ols">100% Macro Bias Eliminated</div>
         </div>
         """, unsafe_allow_html=True)
     with col3:
